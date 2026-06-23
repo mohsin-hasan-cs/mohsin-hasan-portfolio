@@ -89,7 +89,7 @@
   --blue-light:  #0B2820;
   --blue-mid:    #163D30;
   --blue-border: #225540;
-  --blue-dark:   #7ACFB8;
+  --blue-dark:   #8EDED0;
 
   --purple:        #9D8EEA;
   --purple-light:  #1C1638;
@@ -482,13 +482,17 @@ input, textarea { font: inherit; color: inherit; }
   box-shadow: var(--shadow-md);
 }
 
+[data-theme="dark"] .avatar-circle {
+  background: linear-gradient(135deg, #162838 0%, #1E1245 100%);
+  border-color: var(--blue);
+}
+
 .avatar-initials {
   font-family: var(--font-display);
   font-size: 52px; font-weight: 700;
-  background: linear-gradient(130deg, var(--blue), var(--purple));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--blue-dark);
+  background: none;
+  -webkit-text-fill-color: unset;
   user-select: none;
 }
 
@@ -1013,15 +1017,4 @@ input, textarea { font: inherit; color: inherit; }
   -webkit-text-fill-color: transparent;
 }
 
-/* ===== MOBILE HERO — text first, avatar below ===== */
-@media (max-width: 768px) {
-  .hero-section {
-    flex-direction: column;
-  }
-  .hero-right {
-    order: 2;
-  }
-  .hero-left {
-    order: 1;
-  }
-}
+
