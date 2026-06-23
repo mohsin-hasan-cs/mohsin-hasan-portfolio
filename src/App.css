@@ -999,3 +999,29 @@ input, textarea { font: inherit; color: inherit; }
 @keyframes spin {
   to { transform: rotate(360deg); }
 }
+
+/* ===== DARK MODE AVATAR FIX — initials visible on dark bg ===== */
+[data-theme="dark"] .avatar-circle {
+  background: linear-gradient(135deg, rgba(77,189,160,0.15) 0%, rgba(157,142,234,0.15) 100%);
+  border-color: rgba(77,189,160,0.45);
+}
+
+[data-theme="dark"] .avatar-initials {
+  background: linear-gradient(130deg, #6ED8BC 0%, #C4B8F5 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===== MOBILE HERO — text first, avatar below ===== */
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column;
+  }
+  .hero-right {
+    order: 2;
+  }
+  .hero-left {
+    order: 1;
+  }
+}
