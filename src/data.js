@@ -226,6 +226,23 @@ export const PROJECTS = [
     featured: false,
   },
   {
+    id: 'symphony',
+    name: 'UPS Symphony',
+    clientLabel: 'UPS',
+    clientColor: 'amber',
+    company: 'UPS',
+    domain: 'Supply Chain · Global',
+    description: 'Enterprise supply chain visibility platform that provides a single source of truth across transportation, warehouse management, and international trade compliance. Developed scalable UI features for complex enterprise workflows, built flexible and configurable components that adapt to diverse business requirements, and contributed to performance improvements and a maintainable, modular frontend architecture.',
+    stack: [
+      { label: 'Angular',           color: 'blue'    },
+      { label: 'TypeScript',        color: 'blue'    },
+      { label: 'MFE',               color: 'purple' },
+      { label: 'HTML5 / CSS',       color: 'neutral' },
+      { label: 'Angular Material',  color: 'teal'    },
+    ],
+    featured: false,
+  },
+  {
     id: 'agrowave',
     name: 'Agrowave',
     clientLabel: 'Agrowave',
